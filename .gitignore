@@ -1,0 +1,6 @@
+node_modules/
+.kiro/
+test/
+website-tmp/
+.vscode/
+.omx/
