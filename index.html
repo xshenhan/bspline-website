@@ -825,7 +825,7 @@
             stroke-linejoin: round;
         }
         .bspline-control-point {
-            fill: #598be7;
+            fill: rgb(238, 200, 176);
             stroke: #ffffff;
             stroke-width: 1.8;
             cursor: grab;
@@ -844,10 +844,10 @@
             stroke-width: 2;
         }
         .bspline-knot-end {
-            fill: #cfcfcf;
+            fill: rgb(235, 192, 137);
         }
         .bspline-knot {
-            fill: #666666ff;
+            fill: rgb(235, 192, 137);
             stroke: #ffffff;
             stroke-width: 1.8;
             cursor: ew-resize;
@@ -914,12 +914,12 @@
         /* Optional control polygon */
         .fit-control polyline {
             fill: none;
-            stroke: #cbbf9f;
+            stroke: rgb(238, 200, 176);
             stroke-width: 1.5;
             stroke-dasharray: 5 5;
             opacity: 0.9;
         }
-        .fit-control circle { fill: #cbbf9f; }
+        .fit-control circle { fill: rgb(238, 200, 176); }
 
         .fit-curve {
             stroke: rgb(153, 51, 51);     /* MIT red — primary themed element */
@@ -928,10 +928,10 @@
             stroke-linecap: round;
         }
 
-        .fit-points circle { fill: #999999; }
+        .fit-points circle { fill: rgb(64, 99, 150); }
 
         .fit-knots circle {
-            fill: #598be7;                /* .text-blue accent */
+            fill: rgb(235, 192, 137);
             stroke: #ffffff;
             stroke-width: 1.5;
             transform-box: fill-box;
@@ -1293,7 +1293,7 @@
                 <div class="bspline-layout">
                     <div class="bspline-copy">
                         <p>
-                            A B-spline defines a smooth curve (<span style="color: rgb(153, 51, 51); font-weight: 600;">the red curve</span>) by a set of knots (<span style="color: #  ; font-weight: 600;">the grey diamonds</span>) and control points (<span style="color: #598be7; font-weight: 600;">the blue dots</span>). 
+                            A B-spline defines a smooth curve (<span style="color: rgb(153, 51, 51); font-weight: 600;">the red curve</span>) by a set of knots (<span style="color: rgb(235, 192, 137); font-weight: 600;">the knot points</span>) and control points (<span style="color: rgb(238, 200, 176); font-weight: 600;">the control points</span>). 
                             Instead of drawing straight lines between waypoints, a B-spline creates a smooth path that follows their overall trend. Think of it like bending a flexible ruler near waypoints instead of connecting them with sharp corners.
                             <br>
                             <!-- The <span style="color: rgb(153, 51, 51); font-weight: 600;">red curve</span>
@@ -1316,8 +1316,8 @@
                                 </div>
                                 <p class="bspline-caption-inline">
                                     Try dragging the
-                                    <span style="color: #598be7; font-weight: 600;">control points</span> and
-                                    <span style="color: #666666ff; font-weight: 600;">knots</span> yourself!
+                                    <span style="color: rgb(238, 200, 176); font-weight: 600;">control points</span> and
+                                    <span style="color: rgb(235, 192, 137); font-weight: 600;">knots</span> yourself!
                                 </p>
                             </div>
                         </div>
@@ -1513,7 +1513,7 @@
                             class: 'bspline-control-point' + (drag && drag.type === 'control' && drag.index === i ? ' is-dragging' : ''),
                             cx: mapX(p.x),
                             cy: mapY(p.y),
-                            r: 7,
+                            r: 6,
                             tabindex: '0',
                             'data-index': String(i),
                             'aria-label': 'Control point ' + (i + 1)
@@ -1538,7 +1538,7 @@
                             class: 'bspline-knot-end',
                             cx: mapX(u),
                             cy: RAIL_Y,
-                            r: 4
+                            r: 6
                         }));
                     });
 
@@ -1554,7 +1554,7 @@
                             'data-index': String(i)
                         });
                         hit.addEventListener('pointerdown', startKnotDrag);
-                        var kx = mapX(u), ks = 8;
+                        var kx = mapX(u), ks = 6;
                         var k = makeEl('polygon', {
                             class: 'bspline-knot' + (drag && drag.type === 'knot' && drag.index === i ? ' is-dragging' : ''),
                             points: kx + ',' + (RAIL_Y - ks) + ' ' + (kx + ks) + ',' + RAIL_Y + ' ' +
@@ -1729,9 +1729,9 @@
                     <h2 id="adaptive-fitting">Fitting a B-spline</h2>
                     <p>
                     The diagram illustrates the iterative fitting of a B-spline to approximate a trajectory.
-                    Given a set of waypoints from a trajectory ( <span style="color:#666666; font-weight: 600;">grey dots</span>), it starts with only the two boundary knots (endpoints) and a coarse
+                    Given a set of waypoints from a trajectory ( <span style="color: rgb(64, 99, 150); font-weight: 600;">data points</span>), it starts with only the two boundary knots (endpoints) and a coarse
                     least-squares B-spline. It measures the <span style="color: #f54254; font-weight: 600;">reconstruction
-                    error</span> against the target trajectory, drops a new <span style="color: #598be7; font-weight: 600;">knot</span>
+                    error</span> against the target trajectory, drops a new <span style="color: rgb(235, 192, 137); font-weight: 600;">knot</span>
                     where the error is worst, and refits. The loop repeats until the largest error
                     falls at or below the selected threshold &mdash; then it starts over.
                     </p>
@@ -2068,7 +2068,7 @@
                                     var cc = document.createElementNS(SVG_NS, 'circle');
                                     cc.setAttribute('cx', mapX(it.control_x[i]));
                                     cc.setAttribute('cy', mapY(it.control_y[i]));
-                                    cc.setAttribute('r', 2);
+                                    cc.setAttribute('r', 6);
                                     this.control.appendChild(cc);
                                 }
                             }
@@ -2120,7 +2120,7 @@
                                     ? ky[i]
                                     : interpolateCurveY(kx[i], curveX, curveY);
                                 dot.setAttribute('cy', mapY(knotY));
-                                dot.setAttribute('r', 4);
+                                dot.setAttribute('r', 6);
                                 if (newSet[kx[i]]) {
                                     dot.setAttribute('class', 'fit-knot-pop');
                                 }
