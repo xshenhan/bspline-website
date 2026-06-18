@@ -606,6 +606,318 @@
         .experiment-item {
             margin: 0;
         }
+        .experiment-video {
+            display: block;
+            aspect-ratio: 16 / 9;
+            width: 100%;
+            border-radius: 8px;
+            background: #000;
+            object-fit: cover;
+        }
+        .real-results-title {
+            margin-top: 28px;
+            margin-bottom: 10px;
+        }
+        .real-results-wrap {
+            margin: 16px 0 22px;
+            overflow-x: auto;
+            border: 1px solid #e8dede;
+            border-radius: 8px;
+            background: #ffffff;
+        }
+        .real-results-table {
+            width: 100%;
+            min-width: 760px;
+            border-collapse: collapse;
+            color: #333333;
+            font-size: 0.9em;
+            line-height: 1.25;
+        }
+        .real-results-table caption {
+            padding: 12px 14px;
+            color: rgb(153, 51, 51);
+            font-family: 'Asap', roboto, sans-serif;
+            font-size: 1.15em;
+            font-weight: 600;
+            text-align: left;
+            caption-side: top;
+            background: #fbf8f8;
+            border-bottom: 1px solid #e8dede;
+        }
+        .real-results-table th,
+        .real-results-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #eeeeee;
+            border-right: 1px solid #eeeeee;
+            vertical-align: middle;
+            text-align: center;
+        }
+        .real-results-table th:last-child,
+        .real-results-table td:last-child {
+            border-right: 0;
+        }
+        .real-results-table tbody tr:last-child td {
+            border-bottom: 0;
+        }
+        .real-results-table thead th {
+            color: #666666;
+            background: #fafafa;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .real-results-table .task-cell {
+            color: rgb(153, 51, 51);
+            font-family: 'Asap', roboto, sans-serif;
+            font-weight: 600;
+            text-align: left;
+            white-space: nowrap;
+        }
+        .real-results-table .metric-cell {
+            color: #666666;
+            font-size: 0.92em;
+            text-align: left;
+            white-space: nowrap;
+        }
+        .real-results-table .result-cell {
+            font-family: "Source Code Pro", monospace;
+            font-size: 0.92em;
+            font-variant-numeric: tabular-nums;
+        }
+        .real-results-table .metric-cell span,
+        .real-results-table .result-cell span {
+            display: block;
+        }
+        .real-results-table .metric-cell span + span,
+        .real-results-table .result-cell span + span {
+            margin-top: 4px;
+        }
+        .real-results-table .bsp-cell {
+            background: #fbf7f7;
+        }
+        .real-results-table .metric-highlight {
+            color: rgb(153, 51, 51);
+            font-weight: 700;
+        }
+        .real-results-analysis {
+            margin: 8px 0 0;
+            color: #555555;
+            font-size: 0.96em;
+        }
+        .real-video-title {
+            margin-top: 30px;
+            margin-bottom: 8px;
+        }
+        .real-video-intro {
+            margin-bottom: 18px;
+            color: #555555;
+            font-size: 0.96em;
+        }
+        .real-video-task {
+            margin: 22px 0 28px;
+            padding-top: 16px;
+            border-top: 1px solid #e8dede;
+        }
+        .real-video-task h4 {
+            margin: 0 0 14px;
+            font-size: 20px;
+        }
+        .real-video-row {
+            display: grid;
+            grid-template-columns: 150px minmax(0, 1fr);
+            gap: 14px;
+            align-items: start;
+            margin-bottom: 18px;
+        }
+        .real-video-row-label {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 8px;
+            color: rgb(153, 51, 51);
+            font-family: 'Asap', roboto, sans-serif;
+            font-size: 0.95em;
+            font-weight: 600;
+            line-height: 1.25;
+        }
+        .real-video-controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .real-video-control {
+            appearance: none;
+            -webkit-appearance: none;
+            padding: 5px 10px;
+            border: 1px solid rgb(153, 51, 51);
+            border-radius: 999px;
+            background: #ffffff;
+            color: rgb(153, 51, 51);
+            font-family: 'Asap', roboto, sans-serif;
+            font-size: 0.78em;
+            font-weight: 600;
+            line-height: 1.2;
+            cursor: pointer;
+        }
+        .real-video-control:hover,
+        .real-video-control:focus {
+            background: rgb(153, 51, 51);
+            color: #ffffff;
+            outline: none;
+        }
+        .real-video-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+        }
+        .real-video-cell {
+            overflow: hidden;
+            margin: 0;
+            border: 1px solid #d9d9d9;
+            border-radius: 8px;
+            background: #ffffff;
+        }
+        .real-video-media {
+            position: relative;
+            background: #ffffff;
+        }
+        .real-video-media video {
+            display: block;
+            aspect-ratio: 16 / 9;
+            width: 100%;
+            background: #ffffff;
+            object-fit: cover;
+            cursor: pointer;
+        }
+        .real-video-play {
+            appearance: none;
+            -webkit-appearance: none;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            padding: 0;
+            border: 1px solid rgba(153, 51, 51, 0.35);
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.92);
+            color: rgb(153, 51, 51);
+            cursor: pointer;
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.96);
+            transition: opacity 140ms ease, transform 140ms ease, background-color 140ms ease;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+        }
+        .real-video-media:hover .real-video-play,
+        .real-video-play:focus,
+        .real-video-play.is-visible {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+        .real-video-play:hover,
+        .real-video-play:focus {
+            background: #ffffff;
+            outline: none;
+        }
+        .real-video-play::before {
+            content: '';
+            display: block;
+            width: 0;
+            height: 0;
+            margin-left: 3px;
+            border-top: 9px solid transparent;
+            border-bottom: 9px solid transparent;
+            border-left: 14px solid currentColor;
+        }
+        .real-video-play.is-playing::before {
+            width: 14px;
+            height: 16px;
+            margin-left: 0;
+            border-top: 0;
+            border-bottom: 0;
+            border-left: 5px solid currentColor;
+            border-right: 5px solid currentColor;
+        }
+        .real-video-cell span {
+            display: block;
+            padding: 7px 9px;
+            border-top: 1px solid #ececec;
+            color: #666666;
+            font-size: 0.76em;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            line-height: 1.2;
+            text-align: center;
+            text-transform: uppercase;
+        }
+        .sim-results-title {
+            margin-top: 34px;
+            margin-bottom: 8px;
+        }
+        .sim-results-intro,
+        .sim-results-note {
+            color: #555555;
+            font-size: 0.96em;
+        }
+        .sim-result-grid {
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 16px;
+            margin: 18px 0 12px;
+            padding-bottom: 8px;
+            overflow-x: auto;
+        }
+        .sim-result-card {
+            flex: 0 0 245px;
+            overflow: hidden;
+            border: 1px solid #d9d9d9;
+            border-radius: 8px;
+            background: #ffffff;
+        }
+        .sim-result-card h4 {
+            margin: 0;
+            padding: 10px 12px;
+            border-bottom: 1px solid #ececec;
+            color: rgb(153, 51, 51);
+            font-size: 18px;
+            font-weight: 500;
+        }
+        .sim-result-card .real-video-media video {
+            aspect-ratio: 16 / 9;
+        }
+        .sim-result-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.86em;
+            line-height: 1.2;
+        }
+        .sim-result-table th,
+        .sim-result-table td {
+            padding: 8px 10px;
+            border-top: 1px solid #eeeeee;
+            border-right: 1px solid #eeeeee;
+            text-align: center;
+        }
+        .sim-result-table th:last-child,
+        .sim-result-table td:last-child {
+            border-right: 0;
+        }
+        .sim-result-table thead th {
+            color: #666666;
+            background: #fafafa;
+            font-weight: 600;
+        }
+        .sim-result-table tbody th {
+            color: #666666;
+            font-weight: 600;
+            text-align: left;
+        }
+        .sim-result-table .success-highlight {
+            color: rgb(153, 51, 51);
+            font-weight: 700;
+        }
         .experiment-placeholder {
             display: flex;
             align-items: center;
@@ -621,6 +933,13 @@
         }
         @media (max-width: 700px) {
             .experiment-grid { grid-template-columns: 1fr; }
+            .real-video-row { grid-template-columns: 1fr; }
+            .real-video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .sim-result-card { flex-basis: 230px; }
+        }
+        @media (max-width: 480px) {
+            .real-video-grid { grid-template-columns: 1fr; }
+            .sim-result-card { flex-basis: 220px; }
         }
 
         /* ===== Code and Data tiles ===== */
@@ -1152,7 +1471,7 @@
                   To use it, replace a `.teleop-placeholder` with:
                     <div class="rollout-video-wrap">
                       <video class="rollout-video" muted loop playsinline preload="metadata">
-                        <source src="assets/your_clip.mp4" type="video/mp4">
+                        <source src="path/to/clip.mp4" type="video/mp4">
                       </video>
                     </div>
                   and add the card's id to the `roots` list below.
@@ -2469,19 +2788,589 @@
 
                 <div class="experiment-grid">
                     <figure class="experiment-item">
-                        <div class="experiment-placeholder">Video coming soon</div>
+                        <video class="experiment-video" controls muted loop playsinline preload="metadata">
+                            <source src="assets/real-world-demo-raw/table-cleaning/clean-table-act-1-1.mp4" type="video/mp4">
+                        </video>
                         <figcaption style="text-align: center; margin-top: 8px; font-size: 0.85em; color: #777; font-style: italic;">
-                            Placeholder
+                            ACT
                         </figcaption>
                     </figure>
 
                     <figure class="experiment-item">
-                        <div class="experiment-placeholder">Video coming soon</div>
+                        <video class="experiment-video" controls muted loop playsinline preload="metadata">
+                            <source src="assets/real-world-demo-raw/table-cleaning/clean-table-act-bspline-4x.mp4" type="video/mp4">
+                        </video>
                         <figcaption style="text-align: center; margin-top: 8px; font-size: 0.85em; color: #777; font-style: italic;">
-                            Placeholder
+                            ACT B-spline 4x
                         </figcaption>
                     </figure>
                 </div>
+
+                <h3 class="real-results-title">Real-World Results</h3>
+
+                <div class="real-results-wrap" role="region" aria-label="Diffusion Policy real-world success rate and average completion time" tabindex="0">
+                    <table class="real-results-table">
+                        <caption>Diffusion Policy</caption>
+                        <thead>
+                            <tr>
+                                <th>Task</th>
+                                <th>Metric</th>
+                                <th>Diff. 1X</th>
+                                <th>Diff. + BSP 1X</th>
+                                <th>Diff. 2X</th>
+                                <th>Diff. + BSP 2X</th>
+                                <th>Diff. 4X</th>
+                                <th>Diff. + BSP 4X</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="task-cell">Cube Picking</td>
+                                <td class="metric-cell"><span>Success rate</span><span>Avg. time</span></td>
+                                <td class="result-cell"><span>19/20</span><span>6.48s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">20/20</span><span class="metric-highlight">6.31s</span></td>
+                                <td class="result-cell"><span>20/20</span><span>4.58s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">20/20</span><span class="metric-highlight">3.43s</span></td>
+                                <td class="result-cell"><span>20/20</span><span>3.52s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">20/20</span><span class="metric-highlight">2.45s</span></td>
+                            </tr>
+                            <tr>
+                                <td class="task-cell">Table Cleaning</td>
+                                <td class="metric-cell"><span>Success rate</span><span>Avg. time</span></td>
+                                <td class="result-cell"><span>11/20</span><span>41.40s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">15/20</span><span class="metric-highlight">36.97s</span></td>
+                                <td class="result-cell"><span class="metric-highlight">15/20</span><span>28.87s</span></td>
+                                <td class="result-cell bsp-cell"><span>14/20</span><span class="metric-highlight">20.81s</span></td>
+                                <td class="result-cell"><span class="metric-highlight">12/20</span><span>23.31s</span></td>
+                                <td class="result-cell bsp-cell"><span>11/20</span><span class="metric-highlight">18.05s</span></td>
+                            </tr>
+                            <tr>
+                                <td class="task-cell">Speed Stacking</td>
+                                <td class="metric-cell"><span>Success rate</span><span>Avg. time</span></td>
+                                <td class="result-cell"><span>14/20</span><span>20.47s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">14/20</span><span class="metric-highlight">18.13s</span></td>
+                                <td class="result-cell"><span>15/20</span><span>13.66s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">15/20</span><span class="metric-highlight">11.45s</span></td>
+                                <td class="result-cell"><span class="metric-highlight">9/20</span><span>10.49s</span></td>
+                                <td class="result-cell bsp-cell"><span>7/20</span><span class="metric-highlight">9.62s</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="real-results-wrap" role="region" aria-label="Regression Policy real-world success rate and average completion time" tabindex="0">
+                    <table class="real-results-table">
+                        <caption>Regression Policy</caption>
+                        <thead>
+                            <tr>
+                                <th>Task</th>
+                                <th>Metric</th>
+                                <th>Reg. 1X</th>
+                                <th>Reg. + BSP 1X</th>
+                                <th>Reg. 2X</th>
+                                <th>Reg. + BSP 2X</th>
+                                <th>Reg. 4X</th>
+                                <th>Reg. + BSP 4X</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="task-cell">Cube Picking</td>
+                                <td class="metric-cell"><span>Success rate</span><span>Avg. time</span></td>
+                                <td class="result-cell"><span>18/20</span><span>9.84s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">19/20</span><span class="metric-highlight">7.92s</span></td>
+                                <td class="result-cell"><span>15/20</span><span>5.55s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">19/20</span><span class="metric-highlight">3.36s</span></td>
+                                <td class="result-cell"><span>19/20</span><span>3.74s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">19/20</span><span class="metric-highlight">2.08s</span></td>
+                            </tr>
+                            <tr>
+                                <td class="task-cell">Table Cleaning</td>
+                                <td class="metric-cell"><span>Success rate</span><span>Avg. time</span></td>
+                                <td class="result-cell"><span>13/20</span><span>49.70s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">18/20</span><span class="metric-highlight">38.47s</span></td>
+                                <td class="result-cell"><span>13/20</span><span>34.48s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">18/20</span><span class="metric-highlight">19.11s</span></td>
+                                <td class="result-cell"><span>13/20</span><span>23.57s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">14/20</span><span class="metric-highlight">11.80s</span></td>
+                            </tr>
+                            <tr>
+                                <td class="task-cell">Speed Stacking</td>
+                                <td class="metric-cell"><span>Success rate</span><span>Avg. time</span></td>
+                                <td class="result-cell"><span>8/20</span><span>19.75s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">16/20</span><span class="metric-highlight">17.61s</span></td>
+                                <td class="result-cell"><span>4/20</span><span>13.49s</span></td>
+                                <td class="result-cell bsp-cell"><span class="metric-highlight">13/20</span><span class="metric-highlight">10.98s</span></td>
+                                <td class="result-cell"><span class="metric-highlight">8/20</span><span class="metric-highlight">10.42s</span></td>
+                                <td class="result-cell bsp-cell"><span>0/20</span><span>NA</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="real-results-analysis">
+                    These real-world results show the main effect of B-spline actions: at the same nominal speed,
+                    BSP usually reduces completion time while maintaining or improving success rate. The gain is
+                    especially clear on Table Cleaning, where Reg. + BSP at 4X finishes in 11.80s compared with
+                    23.57s for Reg. 4X, with slightly higher success (14/20 vs. 13/20). Diffusion Policy shows the
+                    same speed trend, though very aggressive acceleration can trade off success on longer or more
+                    contact-rich tasks: Diff. + BSP 4X is faster on Table Cleaning and Speed Stacking, but has lower
+                    success than the corresponding Diff. 4X baseline. For Regression Policy, BSP substantially
+                    improves Speed Stacking at 1X and 2X, while 4X becomes too aggressive for the bimanual contact
+                    setting and drops to 0/20.
+                </p>
+
+                <h3 class="real-video-title">Detailed Video Comparisons</h3>
+                <p class="real-video-intro">
+                    The rollouts below show the same real-world tasks across the base policy and BSP variants at
+                    increasing execution speeds.
+                </p>
+
+                <div class="real-video-comparisons" aria-label="Detailed real-world video comparisons">
+                    <section class="real-video-task">
+                        <h4>Cube Picking</h4>
+
+                        <div class="real-video-row">
+                            <div class="real-video-row-label">
+                                <span>Diffusion Policy</span>
+                                <div class="real-video-controls">
+                                    <button class="real-video-control" type="button" data-real-video-action="reset">Reset</button>
+                                    <button class="real-video-control" type="button" data-real-video-action="play">Play all</button>
+                                </div>
+                            </div>
+                            <div class="real-video-grid">
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/pick-cube-dp-1.mp4" poster="assets/real-experiments/posters/pick-cube-dp-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>Base</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/pick-cube-dp-bspline-1x-1.mp4" poster="assets/real-experiments/posters/pick-cube-dp-bspline-1x-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 1X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/pick-cube-dp-bspline-2x-1.mp4" poster="assets/real-experiments/posters/pick-cube-dp-bspline-2x-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 2X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/pick-cube-dp-bspline-4x-1.mp4" poster="assets/real-experiments/posters/pick-cube-dp-bspline-4x-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 4X</span>
+                                </figure>
+                            </div>
+                        </div>
+
+                        <div class="real-video-row">
+                            <div class="real-video-row-label">
+                                <span>Regression Policy</span>
+                                <div class="real-video-controls">
+                                    <button class="real-video-control" type="button" data-real-video-action="reset">Reset</button>
+                                    <button class="real-video-control" type="button" data-real-video-action="play">Play all</button>
+                                </div>
+                            </div>
+                            <div class="real-video-grid">
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/pick-cube-act-1.mp4" poster="assets/real-experiments/posters/pick-cube-act-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>Base</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/pick-cube-act-bspline-1x-1.mp4" poster="assets/real-experiments/posters/pick-cube-act-bspline-1x-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 1X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/pick-cube-act-bspline-2x-1.mp4" poster="assets/real-experiments/posters/pick-cube-act-bspline-2x-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 2X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/pick-cube-act-bspline-4x-2.mp4" poster="assets/real-experiments/posters/pick-cube-act-bspline-4x-2.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 4X</span>
+                                </figure>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="real-video-task">
+                        <h4>Table Cleaning</h4>
+
+                        <div class="real-video-row">
+                            <div class="real-video-row-label">
+                                <span>Diffusion Policy</span>
+                                <div class="real-video-controls">
+                                    <button class="real-video-control" type="button" data-real-video-action="reset">Reset</button>
+                                    <button class="real-video-control" type="button" data-real-video-action="play">Play all</button>
+                                </div>
+                            </div>
+                            <div class="real-video-grid">
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/clean-table-dp-1.mp4" poster="assets/real-experiments/posters/clean-table-dp-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>Base</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/clean-table-dp-bspline-1x-1.mp4" poster="assets/real-experiments/posters/clean-table-dp-bspline-1x-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 1X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/clean-table-dp-bspline-2x-1.mp4" poster="assets/real-experiments/posters/clean-table-dp-bspline-2x-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 2X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/clean-table-dp-bspline-4x-1.mp4" poster="assets/real-experiments/posters/clean-table-dp-bspline-4x-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 4X</span>
+                                </figure>
+                            </div>
+                        </div>
+
+                        <div class="real-video-row">
+                            <div class="real-video-row-label">
+                                <span>Regression Policy</span>
+                                <div class="real-video-controls">
+                                    <button class="real-video-control" type="button" data-real-video-action="reset">Reset</button>
+                                    <button class="real-video-control" type="button" data-real-video-action="play">Play all</button>
+                                </div>
+                            </div>
+                            <div class="real-video-grid">
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/clean-table-act-1-2.mp4" poster="assets/real-experiments/posters/clean-table-act-1-2.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>Base</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/clean-table-act-bspline-1x.mp4" poster="assets/real-experiments/posters/clean-table-act-bspline-1x.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 1X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/clean-table-act-bspline-2x.mp4" poster="assets/real-experiments/posters/clean-table-act-bspline-2x.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 2X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/clean-table-act-bspline-4x.mp4" poster="assets/real-experiments/posters/clean-table-act-bspline-4x.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 4X</span>
+                                </figure>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="real-video-task">
+                        <h4>Speed Stacking</h4>
+
+                        <div class="real-video-row">
+                            <div class="real-video-row-label">
+                                <span>Diffusion Policy</span>
+                                <div class="real-video-controls">
+                                    <button class="real-video-control" type="button" data-real-video-action="reset">Reset</button>
+                                    <button class="real-video-control" type="button" data-real-video-action="play">Play all</button>
+                                </div>
+                            </div>
+                            <div class="real-video-grid">
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/dp-speed-stacking.mp4" poster="assets/real-experiments/posters/dp-speed-stacking.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>Base</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/dp-bspline-speed-stacking-1x.mp4" poster="assets/real-experiments/posters/dp-bspline-speed-stacking-1x.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 1X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/dp-bspline-speed-stacking-2x.mp4" poster="assets/real-experiments/posters/dp-bspline-speed-stacking-2x.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 2X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/dp-bspline-speed-stacking-4x.MOV" poster="assets/real-experiments/posters/dp-bspline-speed-stacking-4x.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 4X</span>
+                                </figure>
+                            </div>
+                        </div>
+
+                        <div class="real-video-row">
+                            <div class="real-video-row-label">
+                                <span>Regression Policy</span>
+                                <div class="real-video-controls">
+                                    <button class="real-video-control" type="button" data-real-video-action="reset">Reset</button>
+                                    <button class="real-video-control" type="button" data-real-video-action="play">Play all</button>
+                                </div>
+                            </div>
+                            <div class="real-video-grid">
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/act-speed-stacking-1.MOV" poster="assets/real-experiments/posters/act-speed-stacking-1.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>Base</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/act-bspline-speed-stacking-1x.MOV" poster="assets/real-experiments/posters/act-bspline-speed-stacking-1x.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 1X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/act-bspline-speed-stacking-2x.MOV" poster="assets/real-experiments/posters/act-bspline-speed-stacking-2x.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 2X</span>
+                                </figure>
+                                <figure class="real-video-cell">
+                                    <div class="real-video-media">
+                                        <video src="assets/real-experiments/videos/act-bspline-speed-stacking-3x.MOV" poster="assets/real-experiments/posters/act-bspline-speed-stacking-3x.jpg" muted playsinline preload="metadata"></video>
+                                    </div>
+                                    <span>BSP 3X</span>
+                                </figure>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <h3 id="simulation" class="sim-results-title">Simulation Benchmarks</h3>
+                <p class="sim-results-intro">
+                    BSP is also evaluated on Push-T, RoboMimic, and RoboCasa simulation tasks to check whether the
+                    continuous B-spline action representation preserves imitation-learning performance across simulated
+                    manipulation settings.
+                </p>
+
+                <div class="sim-result-grid" aria-label="Simulation benchmark videos and success rates">
+                    <article class="sim-result-card">
+                        <h4>Push-T</h4>
+                        <div class="real-video-media">
+                            <video src="assets/sim-experiments/videos/pusht_4k.mp4" poster="assets/sim-experiments/posters/pusht_4k.jpg" muted autoplay loop playsinline preload="metadata"></video>
+                        </div>
+                        <table class="sim-result-table">
+                            <thead>
+                                <tr><th></th><th>DP</th><th>Reg.</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th>Base</th><td>72%</td><td>63%</td></tr>
+                                <tr><th>+BSP</th><td class="success-highlight">75%</td><td class="success-highlight">66%</td></tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <article class="sim-result-card">
+                        <h4>Lift</h4>
+                        <div class="real-video-media">
+                            <video src="assets/sim-experiments/videos/lift_fixed_1080p.mp4" poster="assets/sim-experiments/posters/lift_fixed_1080p.jpg" muted autoplay loop playsinline preload="metadata"></video>
+                        </div>
+                        <table class="sim-result-table">
+                            <thead>
+                                <tr><th></th><th>DP</th><th>Reg.</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th>Base</th><td>100%</td><td>99%</td></tr>
+                                <tr><th>+BSP</th><td class="success-highlight">100%</td><td>91%</td></tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <article class="sim-result-card">
+                        <h4>Square</h4>
+                        <div class="real-video-media">
+                            <video src="assets/sim-experiments/videos/square_fixed_1080p.mp4" poster="assets/sim-experiments/posters/square_fixed_1080p.jpg" muted autoplay loop playsinline preload="metadata"></video>
+                        </div>
+                        <table class="sim-result-table">
+                            <thead>
+                                <tr><th></th><th>DP</th><th>Reg.</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th>Base</th><td>N/A</td><td>N/A</td></tr>
+                                <tr><th>+BSP</th><td>N/A</td><td>N/A</td></tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <article class="sim-result-card">
+                        <h4>Sink Faucet</h4>
+                        <div class="real-video-media">
+                            <video src="assets/sim-experiments/videos/TurnOffSinkFaucet_4k.mp4" poster="assets/sim-experiments/posters/TurnOffSinkFaucet_4k.jpg" muted autoplay loop playsinline preload="metadata"></video>
+                        </div>
+                        <table class="sim-result-table">
+                            <thead>
+                                <tr><th></th><th>DP</th><th>Reg.</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th>Base</th><td>79%</td><td>84%</td></tr>
+                                <tr><th>+BSP</th><td class="success-highlight">85%</td><td class="success-highlight">94%</td></tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <article class="sim-result-card">
+                        <h4>Coffee Button</h4>
+                        <div class="real-video-media">
+                            <video src="assets/sim-experiments/videos/CoffeePressButton_4k.mp4" poster="assets/sim-experiments/posters/CoffeePressButton_4k.jpg" muted autoplay loop playsinline preload="metadata"></video>
+                        </div>
+                        <table class="sim-result-table">
+                            <thead>
+                                <tr><th></th><th>DP</th><th>Reg.</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th>Base</th><td>93%</td><td>89%</td></tr>
+                                <tr><th>+BSP</th><td class="success-highlight">94%</td><td class="success-highlight">93%</td></tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <article class="sim-result-card">
+                        <h4>Microwave</h4>
+                        <div class="real-video-media">
+                            <video src="assets/sim-experiments/videos/TurnOffMicrowave_4k.mp4" poster="assets/sim-experiments/posters/TurnOffMicrowave_4k.jpg" muted autoplay loop playsinline preload="metadata"></video>
+                        </div>
+                        <table class="sim-result-table">
+                            <thead>
+                                <tr><th></th><th>DP</th><th>Reg.</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th>Base</th><td>77%</td><td>93%</td></tr>
+                                <tr><th>+BSP</th><td class="success-highlight">89%</td><td class="success-highlight">97%</td></tr>
+                            </tbody>
+                        </table>
+                    </article>
+
+                    <article class="sim-result-card">
+                        <h4>Close Door</h4>
+                        <div class="real-video-media">
+                            <video src="assets/sim-experiments/videos/CloseSingleDoor_4k.mp4" poster="assets/sim-experiments/posters/CloseSingleDoor_4k.jpg" muted autoplay loop playsinline preload="metadata"></video>
+                        </div>
+                        <table class="sim-result-table">
+                            <thead>
+                                <tr><th></th><th>DP</th><th>Reg.</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><th>Base</th><td>27%</td><td>40%</td></tr>
+                                <tr><th>+BSP</th><td class="success-highlight">46%</td><td class="success-highlight">60%</td></tr>
+                            </tbody>
+                        </table>
+                    </article>
+                </div>
+
+                <p class="sim-results-note">
+                    Across these simulation benchmarks, BSP generally matches or improves the corresponding baseline
+                    success rates, with the largest gains appearing in the RoboCasa tasks such as Close Door and
+                    Microwave.
+                </p>
+                <script>
+                    (function () {
+                        var mediaVideos = Array.prototype.slice.call(document.querySelectorAll('.real-video-media video'));
+                        var rows = document.querySelectorAll('.real-video-row');
+                        function setButtonState(video, button) {
+                            if (!button) return;
+                            var isPlaying = !video.paused && !video.ended;
+                            button.classList.toggle('is-playing', isPlaying);
+                            button.classList.toggle('is-visible', isPlaying);
+                            button.setAttribute('aria-label', isPlaying ? 'Pause video' : 'Play video');
+                        }
+
+                        function toggleVideo(video, button) {
+                            if (video.paused || video.ended) {
+                                video.muted = true;
+                                video.play().catch(function () {});
+                            } else {
+                                video.pause();
+                            }
+                            setButtonState(video, button);
+                        }
+
+                        mediaVideos.forEach(function (video) {
+                            var media = video.closest('.real-video-media');
+                            var button = document.createElement('button');
+                            button.className = 'real-video-play';
+                            button.type = 'button';
+                            button.setAttribute('aria-label', 'Play video');
+
+                            if (media) media.appendChild(button);
+
+                            button.addEventListener('click', function (ev) {
+                                ev.stopPropagation();
+                                toggleVideo(video, button);
+                            });
+                            video.addEventListener('click', function () {
+                                toggleVideo(video, button);
+                            });
+                            video.addEventListener('play', function () {
+                                setButtonState(video, button);
+                            });
+                            video.addEventListener('pause', function () {
+                                setButtonState(video, button);
+                            });
+                            video.addEventListener('ended', function () {
+                                setButtonState(video, button);
+                            });
+                        });
+
+                        rows.forEach(function (row) {
+                            var videos = Array.prototype.slice.call(row.querySelectorAll('video'));
+                            var reset = row.querySelector('[data-real-video-action="reset"]');
+                            var play = row.querySelector('[data-real-video-action="play"]');
+
+                            function resetVideos() {
+                                videos.forEach(function (video) {
+                                    video.pause();
+                                    try { video.currentTime = 0; } catch (e) {}
+                                    video.load();
+                                    setButtonState(video, video.parentElement && video.parentElement.querySelector('.real-video-play'));
+                                });
+                            }
+
+                            function playVideos() {
+                                videos.forEach(function (video) {
+                                    video.pause();
+                                    try { video.currentTime = 0; } catch (e) {}
+                                });
+
+                                window.requestAnimationFrame(function () {
+                                    videos.forEach(function (video) {
+                                        video.muted = true;
+                                        video.play().catch(function () {});
+                                        setButtonState(video, video.parentElement && video.parentElement.querySelector('.real-video-play'));
+                                    });
+                                });
+                            }
+
+                            if (reset) reset.addEventListener('click', resetVideos);
+                            if (play) play.addEventListener('click', playVideos);
+                        });
+
+                        document.querySelectorAll('.sim-result-card video').forEach(function (video) {
+                            video.muted = true;
+                            video.loop = true;
+                            video.play().catch(function () {});
+                        });
+                    })();
+                </script>
             </div>
         </div>
 
