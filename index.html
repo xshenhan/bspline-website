@@ -535,7 +535,7 @@
         }
 
         .text-caption-xs {
-            font-size: 14px;
+            font-size: 16px;
             display: block;
         }
 
@@ -568,7 +568,7 @@
             border-radius: 6px;
             padding: 14px 16px;
             font-family: "Source Code Pro", monospace;
-            font-size: 13px;
+            font-size: 14px;
             line-height: 1.5;
             overflow-x: auto;
             color: #333;
@@ -620,24 +620,24 @@
         }
         .real-results-wrap {
             margin: 16px 0 22px;
-            overflow-x: auto;
+            overflow: hidden;
             border: 1px solid #e8dede;
             border-radius: 8px;
             background: #ffffff;
         }
         .real-results-table {
             width: 100%;
-            min-width: 760px;
+            table-layout: fixed;
             border-collapse: collapse;
             color: #333333;
-            font-size: 0.9em;
-            line-height: 1.25;
+            font-size: 14px;
+            line-height: 1.2;
         }
         .real-results-table caption {
-            padding: 12px 14px;
+            padding: 10px 12px;
             color: rgb(153, 51, 51);
             font-family: 'Asap', roboto, sans-serif;
-            font-size: 1.15em;
+            font-size: 14px;
             font-weight: 600;
             text-align: left;
             caption-side: top;
@@ -646,11 +646,24 @@
         }
         .real-results-table th,
         .real-results-table td {
-            padding: 10px 12px;
+            padding: 6px 5px;
             border-bottom: 1px solid #eeeeee;
             border-right: 1px solid #eeeeee;
             vertical-align: middle;
             text-align: center;
+            overflow-wrap: anywhere;
+        }
+        .real-results-table th:nth-child(1),
+        .real-results-table td:nth-child(1) {
+            width: 13%;
+        }
+        .real-results-table th:nth-child(2),
+        .real-results-table td:nth-child(2) {
+            width: 12%;
+        }
+        .real-results-table th:nth-child(n+3),
+        .real-results-table td:nth-child(n+3) {
+            width: 12.5%;
         }
         .real-results-table th:last-child,
         .real-results-table td:last-child {
@@ -662,25 +675,27 @@
         .real-results-table thead th {
             color: #666666;
             background: #fafafa;
+            font-size: 11px;
             font-weight: 600;
-            white-space: nowrap;
+            white-space: normal;
         }
         .real-results-table .task-cell {
             color: rgb(153, 51, 51);
             font-family: 'Asap', roboto, sans-serif;
+            font-size: 11px;
             font-weight: 600;
             text-align: left;
-            white-space: nowrap;
+            white-space: normal;
         }
         .real-results-table .metric-cell {
             color: #666666;
-            font-size: 0.92em;
+            font-size: 11px;
             text-align: left;
-            white-space: nowrap;
+            white-space: normal;
         }
         .real-results-table .result-cell {
             font-family: "Source Code Pro", monospace;
-            font-size: 0.92em;
+            font-size: 13px;
             font-variant-numeric: tabular-nums;
         }
         .real-results-table .metric-cell span,
@@ -689,7 +704,7 @@
         }
         .real-results-table .metric-cell span + span,
         .real-results-table .result-cell span + span {
-            margin-top: 4px;
+            margin-top: 3px;
         }
         .real-results-table .bsp-cell {
             background: #fbf7f7;
@@ -702,6 +717,84 @@
             margin: 8px 0 0;
             color: #555555;
             font-size: 0.96em;
+        }
+        .real-results-findings {
+            margin: 8px 0 0;
+            padding-left: 0;
+            list-style: none;
+            color: #555555;
+            font-size: 0.96em;
+        }
+        .real-results-findings li {
+            margin-bottom: 6px;
+        }
+        .real-results-findings b {
+            color: rgb(153, 51, 51);
+        }
+        .real-results-figure-item {
+            margin: 12px 0 10px;
+            list-style: none;
+        }
+        .real-results-figure {
+            margin: 0;
+        }
+        .real-results-figure img {
+            width: 100%;
+            height: auto;
+            border: 1px solid #e8dede;
+            border-radius: 6px;
+            background: #ffffff;
+        }
+        .real-results-figure-narrow img {
+            max-width: 520px;
+        }
+        .real-results-figure figcaption {
+            margin-top: 6px;
+            color: #666666;
+            font-size: 0.9em;
+            line-height: 1.3;
+        }
+        .real-results-split-finding {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(180px, 0.8fr);
+            gap: 14px;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+        .real-results-split-finding p {
+            margin: 0;
+        }
+        .real-results-split-finding .real-results-figure {
+            margin: 0;
+        }
+        .real-results-split-finding img {
+            width: 100%;
+            max-width: 320px;
+        }
+        @media screen and (max-width: 640px) {
+            .real-results-table {
+                font-size: 11px;
+                line-height: 1.15;
+            }
+            .real-results-table caption {
+                font-size: 13px;
+                padding: 8px 10px;
+            }
+            .real-results-table th,
+            .real-results-table td {
+                padding: 5px 3px;
+            }
+            .real-results-table thead th,
+            .real-results-table .task-cell {
+                font-size: 9px;
+            }
+            .real-results-table .metric-cell,
+            .real-results-table .result-cell {
+                font-size: 10px;
+            }
+            .real-results-split-finding {
+                grid-template-columns: 1fr;
+            }
         }
         .real-video-title {
             margin-top: 30px;
@@ -811,8 +904,7 @@
             box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
         }
         .real-video-media:hover .real-video-play,
-        .real-video-play:focus,
-        .real-video-play.is-visible {
+        .real-video-play:focus {
             opacity: 1;
             transform: translate(-50%, -50%) scale(1);
         }
@@ -862,15 +954,13 @@
             font-size: 0.96em;
         }
         .sim-result-grid {
-            display: flex;
-            flex-wrap: nowrap;
-            gap: 16px;
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 8px;
             margin: 18px 0 12px;
-            padding-bottom: 8px;
-            overflow-x: auto;
         }
         .sim-result-card {
-            flex: 0 0 245px;
+            min-width: 0;
             overflow: hidden;
             border: 1px solid #d9d9d9;
             border-radius: 8px;
@@ -878,27 +968,36 @@
         }
         .sim-result-card h4 {
             margin: 0;
-            padding: 10px 12px;
+            padding: 6px 4px;
             border-bottom: 1px solid #ececec;
             color: rgb(153, 51, 51);
-            font-size: 18px;
+            font-size: 14px;
             font-weight: 500;
+            line-height: 1.15;
+            text-align: center;
+            white-space: normal;
         }
         .sim-result-card .real-video-media video {
             aspect-ratio: 16 / 9;
         }
         .sim-result-table {
             width: 100%;
+            table-layout: fixed;
             border-collapse: collapse;
-            font-size: 0.86em;
+            font-size: 13px;
             line-height: 1.2;
         }
         .sim-result-table th,
         .sim-result-table td {
-            padding: 8px 10px;
+            padding: 5px 3px;
             border-top: 1px solid #eeeeee;
             border-right: 1px solid #eeeeee;
             text-align: center;
+            overflow-wrap: anywhere;
+            white-space: normal;
+        }
+        .sim-result-table td {
+            font-size: 13px;
         }
         .sim-result-table th:last-child,
         .sim-result-table td:last-child {
@@ -907,16 +1006,79 @@
         .sim-result-table thead th {
             color: #666666;
             background: #fafafa;
+            font-size: 13px;
             font-weight: 600;
         }
         .sim-result-table tbody th {
             color: #666666;
+            font-size: 12px;
             font-weight: 600;
             text-align: left;
         }
         .sim-result-table .success-highlight {
             color: rgb(153, 51, 51);
             font-weight: 700;
+        }
+        .pusht-speedup-panel {
+            margin: 18px 0 12px;
+            border: 1px solid #e8dede;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #ffffff;
+        }
+        .pusht-speedup-panel h4 {
+            margin: 0;
+            padding: 10px 12px;
+            border-bottom: 1px solid #e8dede;
+            color: rgb(153, 51, 51);
+            font-size: 18px;
+            font-weight: 500;
+        }
+        .pusht-speedup-table {
+            width: 100%;
+            table-layout: fixed;
+            border-collapse: collapse;
+        }
+        .pusht-speedup-table th,
+        .pusht-speedup-table td {
+            padding: 8px 7px;
+            border-right: 1px solid #eeeeee;
+            border-bottom: 1px solid #eeeeee;
+            color: #333333;
+            font-size: 13px;
+            line-height: 1.2;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .pusht-speedup-table th:last-child,
+        .pusht-speedup-table td:last-child {
+            border-right: 0;
+        }
+        .pusht-speedup-table tbody tr:last-child th,
+        .pusht-speedup-table tbody tr:last-child td {
+            border-bottom: 0;
+        }
+        .pusht-speedup-table thead th {
+            color: #666666;
+            background: #fafafa;
+            font-weight: 600;
+        }
+        .pusht-speedup-table tbody th {
+            color: rgb(153, 51, 51);
+            font-weight: 600;
+        }
+        .pusht-speedup-table .bsp-cell {
+            background: #fbf7f7;
+            color: rgb(153, 51, 51);
+            font-weight: 700;
+        }
+        .pusht-speedup-summary {
+            margin: 0;
+            padding: 10px 12px;
+            border-top: 1px solid #e8dede;
+            color: #555555;
+            font-size: 0.96em;
+            line-height: 1.35;
         }
         .experiment-placeholder {
             display: flex;
@@ -935,11 +1097,34 @@
             .experiment-grid { grid-template-columns: 1fr; }
             .real-video-row { grid-template-columns: 1fr; }
             .real-video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .sim-result-card { flex-basis: 230px; }
+            .sim-result-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 6px;
+            }
+            .sim-result-card h4 { font-size: 15px; }
+            .sim-result-table,
+            .sim-result-table td { font-size: 13px; }
+            .sim-result-table thead th,
+            .sim-result-table tbody th { font-size: 12px; }
+            .pusht-speedup-table th,
+            .pusht-speedup-table td { font-size: 11px; }
         }
         @media (max-width: 480px) {
             .real-video-grid { grid-template-columns: 1fr; }
-            .sim-result-card { flex-basis: 220px; }
+            .sim-result-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 3px;
+            }
+            .sim-result-card h4 { font-size: 14px; }
+            .sim-result-table,
+            .sim-result-table td { font-size: 12px; }
+            .sim-result-table thead th,
+            .sim-result-table tbody th { font-size: 11px; }
+            .pusht-speedup-table th,
+            .pusht-speedup-table td {
+                padding: 6px 4px;
+                font-size: 10px;
+            }
         }
 
         /* ===== Code and Data tiles ===== */
@@ -2789,7 +2974,7 @@
                 <div class="experiment-grid">
                     <figure class="experiment-item">
                         <video class="experiment-video" controls muted loop playsinline preload="metadata">
-                            <source src="assets/real-world-demo-raw/table-cleaning/clean-table-act-1-1.mp4" type="video/mp4">
+                            <source src="assets/real-world-demo-raw/table-cleaning/clean-table-act-1-1.mov" type="video/mp4">
                         </video>
                         <figcaption style="text-align: center; margin-top: 8px; font-size: 0.85em; color: #777; font-style: italic;">
                             ACT
@@ -2908,19 +3093,25 @@
                     </table>
                 </div>
 
-                <p class="real-results-analysis">
-                    These real-world results show the main effect of B-spline actions: at the same nominal speed,
-                    BSP usually reduces completion time while maintaining or improving success rate. The gain is
-                    especially clear on Table Cleaning, where Reg. + BSP at 4X finishes in 11.80s compared with
-                    23.57s for Reg. 4X, with slightly higher success (14/20 vs. 13/20). Diffusion Policy shows the
-                    same speed trend, though very aggressive acceleration can trade off success on longer or more
-                    contact-rich tasks: Diff. + BSP 4X is faster on Table Cleaning and Speed Stacking, but has lower
-                    success than the corresponding Diff. 4X baseline. For Regression Policy, BSP substantially
-                    improves Speed Stacking at 1X and 2X, while 4X becomes too aggressive for the bimanual contact
-                    setting and drops to 0/20.
-                </p>
+                <ul class="real-results-findings">
+                    <li><b>Faster completion.</b> BSP reduces average completion time across all real-world settings; on Table Cleaning, Reg. + BSP 4X cuts 23.57s to 11.80s.</li>
+                    <li><b>Success is mostly preserved.</b> BSP matches or improves success in 14 of 18 comparisons, including strong gains for Regression Policy on Table Cleaning and Speed Stacking.</li>
+                    <li class="real-results-figure-item">
+                        <figure class="real-results-figure">
+                            <img src="assets/smoothness-3.png" alt="Speed stacking rollout comparison showing jerky Diffusion Policy trajectories and smoother, faster Diffusion plus B-spline trajectories.">
+                            <figcaption>More smoothness examples are shown in the <a href="#real-video-details">detailed video comparisons</a> below.</figcaption>
+                        </figure>
+                    </li>
+                    <li><b>Smoother execution.</b> B-spline actions produce smoother trajectories than discrete action chunks, reducing jerky motion at higher speeds.</li>
+                    <li class="real-results-split-finding">
+                        <p><b>Alignment matters.</b> Inference-time segment alignment keeps consecutive spline segments continuous, which is critical for stable high-speed execution.</p>
+                        <figure class="real-results-figure">
+                            <img src="assets/table5-combined-1.png" alt="Alignment ablation showing higher achieved speedup and success rate with segment alignment than without alignment.">
+                        </figure>
+                    </li>
+                </ul>
 
-                <h3 class="real-video-title">Detailed Video Comparisons</h3>
+                <h3 id="real-video-details" class="real-video-title">Detailed Video Comparisons</h3>
                 <p class="real-video-intro">
                     The rollouts below show the same real-world tasks across the base policy and BSP variants at
                     increasing execution speeds.
@@ -3111,7 +3302,7 @@
                                 </figure>
                                 <figure class="real-video-cell">
                                     <div class="real-video-media">
-                                        <video src="assets/real-experiments/videos/dp-bspline-speed-stacking-4x.MOV" poster="assets/real-experiments/posters/dp-bspline-speed-stacking-4x.jpg" muted playsinline preload="metadata"></video>
+                                        <video src="assets/real-experiments/videos/dp-bspline-speed-stacking-4x.mp4" poster="assets/real-experiments/posters/dp-bspline-speed-stacking-4x.jpg" muted playsinline preload="metadata"></video>
                                     </div>
                                     <span>BSP 4X</span>
                                 </figure>
@@ -3129,25 +3320,25 @@
                             <div class="real-video-grid">
                                 <figure class="real-video-cell">
                                     <div class="real-video-media">
-                                        <video src="assets/real-experiments/videos/act-speed-stacking-1.MOV" poster="assets/real-experiments/posters/act-speed-stacking-1.jpg" muted playsinline preload="metadata"></video>
+                                        <video src="assets/real-experiments/videos/act-speed-stacking-1.mp4" poster="assets/real-experiments/posters/act-speed-stacking-1.jpg" muted playsinline preload="metadata"></video>
                                     </div>
                                     <span>Base</span>
                                 </figure>
                                 <figure class="real-video-cell">
                                     <div class="real-video-media">
-                                        <video src="assets/real-experiments/videos/act-bspline-speed-stacking-1x.MOV" poster="assets/real-experiments/posters/act-bspline-speed-stacking-1x.jpg" muted playsinline preload="metadata"></video>
+                                        <video src="assets/real-experiments/videos/act-bspline-speed-stacking-1x.mp4" poster="assets/real-experiments/posters/act-bspline-speed-stacking-1x.jpg" muted playsinline preload="metadata"></video>
                                     </div>
                                     <span>BSP 1X</span>
                                 </figure>
                                 <figure class="real-video-cell">
                                     <div class="real-video-media">
-                                        <video src="assets/real-experiments/videos/act-bspline-speed-stacking-2x.MOV" poster="assets/real-experiments/posters/act-bspline-speed-stacking-2x.jpg" muted playsinline preload="metadata"></video>
+                                        <video src="assets/real-experiments/videos/act-bspline-speed-stacking-2x.mp4" poster="assets/real-experiments/posters/act-bspline-speed-stacking-2x.jpg" muted playsinline preload="metadata"></video>
                                     </div>
                                     <span>BSP 2X</span>
                                 </figure>
                                 <figure class="real-video-cell">
                                     <div class="real-video-media">
-                                        <video src="assets/real-experiments/videos/act-bspline-speed-stacking-3x.MOV" poster="assets/real-experiments/posters/act-bspline-speed-stacking-3x.jpg" muted playsinline preload="metadata"></video>
+                                        <video src="assets/real-experiments/videos/act-bspline-speed-stacking-3x.mp4" poster="assets/real-experiments/posters/act-bspline-speed-stacking-3x.jpg" muted playsinline preload="metadata"></video>
                                     </div>
                                     <span>BSP 3X</span>
                                 </figure>
@@ -3190,24 +3381,8 @@
                                 <tr><th></th><th>DP</th><th>Reg.</th></tr>
                             </thead>
                             <tbody>
-                                <tr><th>Base</th><td>100%</td><td>99%</td></tr>
-                                <tr><th>+BSP</th><td class="success-highlight">100%</td><td>91%</td></tr>
-                            </tbody>
-                        </table>
-                    </article>
-
-                    <article class="sim-result-card">
-                        <h4>Square</h4>
-                        <div class="real-video-media">
-                            <video src="assets/sim-experiments/videos/square_fixed_1080p.mp4" poster="assets/sim-experiments/posters/square_fixed_1080p.jpg" muted autoplay loop playsinline preload="metadata"></video>
-                        </div>
-                        <table class="sim-result-table">
-                            <thead>
-                                <tr><th></th><th>DP</th><th>Reg.</th></tr>
-                            </thead>
-                            <tbody>
-                                <tr><th>Base</th><td>N/A</td><td>N/A</td></tr>
-                                <tr><th>+BSP</th><td>N/A</td><td>N/A</td></tr>
+                                <tr><th>Base</th><td>100%</td><td class="success-highlight">99%</td></tr>
+                                <tr><th>+BSP</th><td>100%</td><td>91%</td></tr>
                             </tbody>
                         </table>
                     </article>
@@ -3282,6 +3457,47 @@
                     success rates, with the largest gains appearing in the RoboCasa tasks such as Close Door and
                     Microwave.
                 </p>
+
+                <div class="pusht-speedup-panel" aria-label="Push-T speedup results">
+                    <h4>Push-T Speedup</h4>
+                    <table class="pusht-speedup-table">
+                        <thead>
+                            <tr>
+                                <th>Target</th>
+                                <th>Score<br>Diff.</th>
+                                <th>Score<br>+BSP</th>
+                                <th>Time<br>Diff.</th>
+                                <th>Time<br>+BSP</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>1X</th>
+                                <td>0.47</td>
+                                <td class="bsp-cell">0.65</td>
+                                <td>12.24s</td>
+                                <td class="bsp-cell">7.20s</td>
+                            </tr>
+                            <tr>
+                                <th>2X</th>
+                                <td>0.57</td>
+                                <td class="bsp-cell">0.71</td>
+                                <td>9.22s</td>
+                                <td class="bsp-cell">4.89s</td>
+                            </tr>
+                            <tr>
+                                <th>4X</th>
+                                <td>0.59</td>
+                                <td class="bsp-cell">0.73</td>
+                                <td>7.19s</td>
+                                <td class="bsp-cell">2.87s</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="pusht-speedup-summary">
+                        BSP improves both score and completion time at every target speedup; at 4X, it raises score from 0.59 to 0.73 while cutting time from 7.19s to 2.87s.
+                    </p>
+                </div>
                 <script>
                     (function () {
                         var mediaVideos = Array.prototype.slice.call(document.querySelectorAll('.real-video-media video'));
@@ -3290,7 +3506,6 @@
                             if (!button) return;
                             var isPlaying = !video.paused && !video.ended;
                             button.classList.toggle('is-playing', isPlaying);
-                            button.classList.toggle('is-visible', isPlaying);
                             button.setAttribute('aria-label', isPlaying ? 'Pause video' : 'Play video');
                         }
 
